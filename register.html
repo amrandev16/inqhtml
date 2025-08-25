@@ -1,0 +1,62 @@
+
+<!-- <?php 
+$conn =new mysqli('localhost','root','','inqilab_db');
+
+
+///////////////////////////
+
+if(isset($_POST['submit'])){
+    $name = $_POST['name'];
+    $email = $_POST['email'];
+    $phone = $_POST['phone'];
+    $password = password_hash($_POST['password'],PASSWORD_DEFAULT);
+    $password_again = password_hash($_POST['password_again'],PASSWORD_DEFAULT);
+    $donation_amount = $_POST['donation_amount'];
+    $donation_month = $_POST['donation_month'];
+
+
+
+
+
+  }
+
+
+
+?> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Inqilab</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    
+  </style>
+</head>
+<body>
+<button class="back_btn"><a href="index.html" class="back_btn">⬅ Back</a>
+</button>
+<section  class="regiter-section" id="register">
+    <div class="register-box">
+   <h2>Register Donor</h2>
+    <form method="POST" enctype="multipart/form-data">
+        Name: <input type="text" name="Enter your name" required placeholder="Name"><br><br>
+        Email: <input type="email" name="email" required placeholder=" Enter your email"><br><br>
+        Phone: <input type="text" name="phone" placeholder=" Enter your  phone number"><br><br>
+        Photo: <input type="file" name="photo"  placeholder=" Enter your  Photo"><br><br>
+        Password: <input type="password" name="password" required placeholder="Enter your Password"><br><br>
+        Password again: <input type="password" name="password_again" required placeholder="Enter your Password again"><br><br>
+        Donation Amount: <input type="number" name="donation_amount" required placeholder="Enter your  Amount"><br><br>
+        Month: <input type="text" name="donation_month" required placeholder="Enter your Month"><br><br>
+        <button type="submit" name="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login</a></p>
+  </div>
+</section>
+
+</body>
+</html>
